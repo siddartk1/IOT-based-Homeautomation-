@@ -7,9 +7,9 @@ Pheripherals  :   Arduino UNO , Temperature system, LED, LDR module, Serial Tank
 // Template ID, Device Name and Auth Token are provided by the Blynk.Cloud
 // See the Device Info tab, or Template settings
 
-#define BLYNK_TEMPLATE_ID "TMPL3U3yamDyL"
+#define BLYNK_TEMPLATE_ID "*******************"
 #define BLYNK_TEMPLATE_NAME "home auto"
-#define BLYNK_AUTH_TOKEN "PmA16EYgNaXgsM42tdjEcHoJ6b44IzMW"
+#define BLYNK_AUTH_TOKEN "************************"
 
 
 // Comment this out to disable prints 
@@ -213,3 +213,4 @@ void loop(void)
   handle_tank();
   
 }
+
